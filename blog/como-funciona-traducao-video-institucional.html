@@ -2,6 +2,14 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5X71HFZ31S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5X71HFZ31S');
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Tradução de Libras em Vídeo: Como Funciona | Tielin Waldhelm</title>
 <meta name="description" content="Veja o passo a passo de como funciona a tradução de vídeos institucionais e educativos para Libras, do envio do material à entrega final.">
@@ -96,5 +104,14 @@
 <footer>
   © Tielin Waldhelm — Intérprete de Libras · Maringá e Londrina, PR
 </footer>
+<script>
+/* Mede cliques no WhatsApp como evento do Analytics */
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href*="wa.me"]');
+  if(a&&typeof gtag==='function'){
+    gtag('event','whatsapp_click',{link_url:a.href,page_path:location.pathname});
+  }
+});
+</script>
 </body>
 </html>
